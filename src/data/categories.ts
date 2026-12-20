@@ -1,0 +1,95 @@
+import type { DrawingCategory } from '../types';
+
+export const DRAWING_CATEGORIES: DrawingCategory[] = [
+  {
+    id: 'animals',
+    title: { en: 'Animals', hi: 'जानवर' },
+    description: {
+      en: 'Friendly kittens, puppies, bunnies, and playful pets.',
+      hi: 'प्यारी बिल्ली, पिल्ले, खरगोश और मज़ेदार पालतू दोस्त।',
+    },
+    accent: 'marigold',
+    image: '/src/assets/images/cat_animals_1797710273806.jpg',
+    bgClass: 'bg-[#FEF3C7]',
+    bgHex: '#FEF3C7',
+    iconName: 'Cat',
+  },
+  {
+    id: 'birds',
+    title: { en: 'Birds', hi: 'पक्षी' },
+    description: {
+      en: 'Cheerful bluebirds, feathered friends, and tiny chirpers.',
+      hi: 'रंगीन चिड़ियाँ, प्यारे पंछी और चहकते दोस्त।',
+    },
+    accent: 'sky',
+    image: '/src/assets/images/cat_birds_1797710273909.jpg',
+    bgClass: 'bg-[#E0F2FE]',
+    bgHex: '#E0F2FE',
+    iconName: 'Bird',
+  },
+  {
+    id: 'vehicles',
+    title: { en: 'Vehicles', hi: 'वाहन' },
+    description: {
+      en: 'Rockets, sailboats, trucks, and fun rides on the move.',
+      hi: 'रॉकेट, नाव, ट्रक और रोमांचक सवारियाँ।',
+    },
+    accent: 'indigo',
+    image: '/src/assets/images/cat_vehicles_1797710273587.jpg',
+    bgClass: 'bg-[#E0E7FF]',
+    bgHex: '#E0E7FF',
+    iconName: 'Car',
+  },
+  {
+    id: 'fruits',
+    title: { en: 'Fruits & Vegetables', hi: 'फल और सब्ज़ियाँ' },
+    description: {
+      en: 'Crisp apples, sweet berries, bananas, and garden veggies.',
+      hi: 'रसीले सेब, केले, स्ट्रॉबेरी और ताज़ी सब्ज़ियाँ।',
+    },
+    accent: 'coral',
+    image: '/src/assets/images/cat_fruits_veg_1797710273864.jpg',
+    bgClass: 'bg-[#FFEDD5]',
+    bgHex: '#FFEDD5',
+    iconName: 'Apple',
+  },
+  {
+    id: 'nature',
+    title: { en: 'Nature & Scenery', hi: 'प्रकृति और दृश्य' },
+    description: {
+      en: 'Smiling suns, blooming flowers, hills, and bright rainbows.',
+      hi: 'मुस्कुराता सूरज, खिलते फूल, पहाड़ियाँ और इंद्रधनुष।',
+    },
+    accent: 'meadow',
+    image: '/src/assets/images/cat_nature_scenery_1797710274136.jpg',
+    bgClass: 'bg-[#D1FAE5]',
+    bgHex: '#D1FAE5',
+    iconName: 'Trees',
+  },
+  {
+    id: 'objects',
+    title: { en: 'Everyday Objects', hi: 'रोज़मर्रा की वस्तुएँ' },
+    description: {
+      en: 'Cozy houses, umbrellas, toys, and everyday favorites.',
+      hi: 'सुंदर घर, छतरी, खिलौने और रोज़मर्रा की चीज़ें।',
+    },
+    accent: 'coral',
+    image: '/src/assets/images/cat_objects_1797710276206.jpg',
+    bgClass: 'bg-[#F3E8FF]',
+    bgHex: '#F3E8FF',
+    iconName: 'Umbrella',
+  },
+  {
+    id: 'fantasy',
+    title: { en: 'Characters & Fantasy', hi: 'किरदार और कल्पना' },
+    description: {
+      en: 'Gentle dragons, smiling stars, and magical storybook friends.',
+      hi: 'प्यारे ड्रैगन, जादुई तारे और कहानी की अनोखी दुनिया।',
+    },
+    accent: 'indigo',
+    image: '/src/assets/images/cat_characters_fantasy_1797710719621.jpg',
+    bgClass: 'bg-[#EDE9FE]',
+    bgHex: '#EDE9FE',
+    iconName: 'Wand2',
+  },
+];

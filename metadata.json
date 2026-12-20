@@ -1,0 +1,6 @@
+{
+  "name": "Kids Drawing Academy",
+  "description": "A colorful, playful, bilingual (English & Hindi) children's drawing education web application for ages 3–12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

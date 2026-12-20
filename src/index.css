@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette — Warm paper canvas (60%), crisp surfaces (30%), cheerful studio accents (10%) */
+  --color-paper: #fcfbf7;
+  --color-paper-warm: #f5f2e9;
+  --color-surface: #ffffff;
+  --color-ink: #1e293b;
+  --color-ink-muted: #526072;
+  --color-line: #e4dfd2;
+  --color-line-strong: #cfc8b6;
+
+  --color-sky-brand: #0284c7;
+  --color-sky-deep: #0369a1;
+  --color-sky-soft: #e0f2fe;
+
+  --color-marigold: #d97706;
+  --color-marigold-bright: #f59e0b;
+  --color-marigold-soft: #fef3c7;
+
+  --color-coral: #e11d48;
+  --color-coral-soft: #ffe4e6;
+
+  --color-meadow: #059669;
+  --color-meadow-soft: #d1fae5;
+
+  --color-indigo-brand: #4f46e5;
+  --color-indigo-soft: #e0e7ff;
+
+  /* Typography */
+  --font-display: "Fredoka", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    background-image: radial-gradient(#e4dfd2 0.8px, transparent 0.8px);
+    background-size: 28px 28px;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    color: var(--color-ink);
+  }
+
+  /* Give Devanagari matras comfortable vertical breathing room */
+  html:lang(hi) body {
+    line-height: 1.6;
+  }
+  html:lang(hi) h1,
+  html:lang(hi) h2,
+  html:lang(hi) h3,
+  html:lang(hi) h4 {
+    line-height: 1.28;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-sky-brand);
+    outline-offset: 2px;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth canvas paper grid background */
+.drawing-paper-surface {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(2, 132, 199, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(2, 132, 199, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Active nav link underline */
+.nav-link-underline {
+  position: relative;
+}
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: var(--color-sky-brand);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nav-link-underline:hover::after,
+.nav-link-underline[data-active="true"]::after {
+  transform: scaleX(1);
+}
