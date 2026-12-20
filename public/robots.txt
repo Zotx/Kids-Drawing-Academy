@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /parents
+Disallow: /artwork
+
+Sitemap: https://kids-drawing-academy.ai.studio/sitemap.xml
